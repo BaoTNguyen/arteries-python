@@ -1,6 +1,6 @@
 # About
 
-arteries is part of [vascular](https://github.com/BaoTNguyen/vascular), the software factory
+arteries is part of [vascular](https://github.com/BaoTNguyen/vascular-v1), the software factory
 monorepo. This repo acts as the memory and audit trail for the coding CLIs you already
 use.
 
@@ -150,7 +150,7 @@ The retrieval package is a hard requirement but is not on PyPI, so it is
 declared in the `dev` dependency group and pinned to vascular's checkout with
 `[tool.uv.sources]`. What arteries imports from it, and why the embedding model
 and dimension are a shared setting rather than an arteries one, is in
-[vascular's README](https://github.com/BaoTNguyen/vascular#how-the-pieces-connect).
+[vascular's README](https://github.com/BaoTNguyen/vascular-v1#how-the-pieces-connect).
 `migrate_embed_dim.py` resizes an existing database when the model changes.
 
 ## Getting things into memory
